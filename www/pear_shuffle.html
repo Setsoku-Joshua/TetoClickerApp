@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spooks | Pear Shuffle</title>
+    <link rel="stylesheet" href="pear_shuffle.css">
+</head>
+<body>
+
+    <div id="bg"></div>
+
+    <div class="ui-wrapper">
+        <div class="header">
+            <h1>Pear Shuffle</h1>
+            <div class="status-text" id="statusText">Watch carefully...</div>
+        </div>
+
+        <div class="game-container" id="gameContainer">
+            <div class="overlay hidden" id="resultScreen">
+                <h2 id="resultTitle">You found it!</h2>
+                <div class="bonus-text" id="bonusText">+0 Tetos Earned!</div>
+                <button class="btn" onclick="returnToProfile()">Claim Tetos</button>
+            </div>
+        </div>
+
+        <div class="controls-hint" id="controlsHint">Press <kbd>R</kbd> to restart.</div>
+    </div>
+
+    <script src="pear_shuffle.js"></script>
+</body>
+</html>

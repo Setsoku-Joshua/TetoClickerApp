@@ -1,0 +1,24 @@
+{
+  "appId": "com.kasanemu.tetoclicker",
+  "appName": "Teto Clicker",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#1a0a0e",
+    "buildOptions": {
+      "keystorePath": "teto-release-key.jks",
+      "keystoreAlias": "teto-key"
+    }
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#1a0a0e",
+      "androidSplashResourceName": "splash",
+      "showSpinner": false
+    }
+  }
+}

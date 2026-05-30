@@ -1,0 +1,22 @@
+{
+  "name": "teto-clicker",
+  "version": "1.0.0",
+  "description": "Teto Clicker - A Kasane Teto fan clicker game",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo 'No build step needed - static HTML game'",
+    "sync": "npx cap sync android",
+    "open:android": "npx cap open android",
+    "run:android": "npx cap run android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0"
+  },
+  "keywords": ["game", "clicker", "teto", "vocaloid"],
+  "author": "Your Name",
+  "license": "MIT"
+}
